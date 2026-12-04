@@ -27,7 +27,7 @@ TACTEVIO biến điện thoại Android thành bộ điều khiển Windows có 
 
 ## Tải phần mềm
 
-Repository hiện hữu (chưa đổi tên trên GitHub), trang phát hành dự kiến: [GitHub Releases](https://github.com/letuantbvn/Stream_Desk_PC/releases).
+Repository dự kiến: [TACTEVIO](https://github.com/letuantbvn/TACTEVIO), trang tải bản phát hành: [GitHub Releases](https://github.com/letuantbvn/TACTEVIO/releases). Các liên kết này chỉ hoạt động sau khi repository và release được công bố.
 
 > Bản V4.0.2 được build và kiểm tra nội bộ. Các tên file sau là tài sản cần upload lên GitHub Release tag v4.0.2; nếu chưa xuất hiện trên trang Releases, sử dụng file trong thư mục dist của máy build. Không có cơ chế tải/cài tự động qua Internet.
 
@@ -194,7 +194,7 @@ Bản 4.0.2 có regression Python và Java, kiểm thử HTTPS/WSS thật trên 
 | Không có dữ liệu media/GPU | Kiểm tra media session, driver và quyền; không tạo số liệu giả |
 | Setup bị Windows chặn | Kiểm tra hash và nguồn, hỏi quản trị viên; không bypass chính sách |
 
-Báo lỗi tại [Issues](https://github.com/letuantbvn/Stream_Desk_PC/issues) kèm phiên bản, Windows/Android, loại kết nối, bước tái hiện và ảnh đã loại thông tin riêng tư. Không gửi token, certificate private key hay dữ liệu ghép nối.
+Báo lỗi tại [Issues](https://github.com/letuantbvn/TACTEVIO/issues) kèm phiên bản, Windows/Android, loại kết nối, bước tái hiện và ảnh đã loại thông tin riêng tư. Không gửi token, certificate private key hay dữ liệu ghép nối.
 
 ## Credits & licenses
 
