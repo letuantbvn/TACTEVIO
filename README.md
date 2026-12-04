@@ -198,7 +198,7 @@ Báo lỗi tại [Issues](https://github.com/letuantbvn/TACTEVIO/issues) kèm ph
 
 ## Credits & licenses
 
-Basil icons by Craftwork (CC BY 4.0) — [license](https://creativecommons.org/licenses/by/4.0/), Inter font by The Inter Project Authors (SIL OFL 1.1). Xem [NOTICE](assets/NOTICE.txt) và [Inter OFL](assets/Inter-OFL.txt). Các thư viện/extension có giấy phép riêng. Project tham khảo ý tưởng Stream Deck và [PhoneBox](https://github.com/ersinkoc/phonebox); không tuyên bố liên kết hoặc chứng nhận từ các dự án này. Chưa có giấy phép mã nguồn project được xác nhận; không mặc định MIT hay quyền sử dụng/phân phối thương mại.
+Basil icons by Craftwork (CC BY 4.0) — [license](https://creativecommons.org/licenses/by/4.0/), Inter font by The Inter Project Authors (SIL OFL 1.1). Xem [NOTICE](assets/NOTICE.txt) và [Inter OFL](assets/Inter-OFL.txt). Các thư viện/extension có giấy phép riêng. Chưa có giấy phép mã nguồn project được xác nhận; không mặc định MIT hay quyền sử dụng/phân phối thương mại.
 
 ---
 
