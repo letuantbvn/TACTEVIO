@@ -1,0 +1,38 @@
+{
+  "name": "streamdesk-v26",
+  "displayName": "TACTEVIO - Local Bridge",
+  "description": "Explicit local TACTEVIO integration. No source code or terminal content is transferred.",
+  "version": "0.2.0",
+  "publisher": "streamdesk-local",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "extensionKind": [
+    "ui"
+  ],
+  "activationEvents": [
+    "onCommand:streamdesk.connect",
+    "onCommand:streamdesk.disconnect"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "streamdesk.connect",
+        "title": "TACTEVIO: Connect Local Bridge"
+      },
+      {
+        "command": "streamdesk.disconnect",
+        "title": "TACTEVIO: Disconnect Local Bridge"
+      }
+    ]
+  }
+}

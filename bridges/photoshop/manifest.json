@@ -1,0 +1,41 @@
+{
+  "manifestVersion": 5,
+  "id": "com.streamdesk.localbridge",
+  "name": "TACTEVIO Local Bridge",
+  "version": "0.2.0",
+  "main": "index.html",
+  "host": [
+    {
+      "app": "PS",
+      "minVersion": "23.3.0"
+    }
+  ],
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "streamdeskPanel",
+      "label": {
+        "default": "TACTEVIO"
+      },
+      "minimumSize": {
+        "width": 250,
+        "height": 180
+      },
+      "preferredDockedSize": {
+        "width": 300,
+        "height": 240
+      },
+      "preferredFloatingSize": {
+        "width": 320,
+        "height": 240
+      }
+    }
+  ],
+  "requiredPermissions": {
+    "network": {
+      "domains": [
+        "http://127.0.0.1:18765"
+      ]
+    }
+  }
+}

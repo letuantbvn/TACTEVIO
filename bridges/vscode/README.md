@@ -1,0 +1,2 @@
+# TACTEVIO VS Code Bridge
+Local-only development extension. Enable VS Code in PC Integration Center and paste the displayed code into `TACTEVIO: Connect Local Bridge`. Focus the trusted VS Code window before invoking actions. Use Disconnect to stop polling. No code or terminal output is sent; only language, diagnostics counts and debug/focus/trust status. No arbitrary command execution. Not installed automatically.
